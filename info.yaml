@@ -1,7 +1,7 @@
 project:
   title:        nyan
-  author:       Peter Nørlund
-  discord:      pchri03.
+  author:       Hao Xuan
+  discord:      phx._.7201
   description:  Nyan Cat
   language:     Verilog
   clock_hz:     25000000
