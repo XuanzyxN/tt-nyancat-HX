@@ -1,6 +1,6 @@
 #pragma once
 
-#include "Vtt_um_nyan.h"
+#include "Vtt_um_xuanzyx_nyan.h"
 
 #include <atomic>
 #include <chrono>
@@ -79,7 +79,7 @@ private:
 
     struct Context
     {
-        Vtt_um_nyan top;
+        Vtt_um_xuanzyx_nyan top;
         std::chrono::high_resolution_clock::time_point lastStep = {};
 
         // Video stuff
