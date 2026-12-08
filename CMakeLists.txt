@@ -27,11 +27,11 @@ target_link_libraries(tt08-nyan PRIVATE $<$<CONFIG:Release>:-flto>)
 target_link_libraries(tt08-nyan PRIVATE Qt5::Widgets Qt5::OpenGL)
 
 verilate(tt08-nyan
-    TOP_MODULE tt_um_nyan
+    TOP_MODULE tt_um_xuanzyx_nyan
     OPT_FAST "-O3 -march=native"
     VERILATOR_ARGS -Wall -I${CMAKE_CURRENT_SOURCE_DIR}/src
     SOURCES
-    src/tt_um_nyan.sv
+    src/tt_um_xuanzyx_nyan.sv
     src/graphics.sv
     src/music.sv
 )
