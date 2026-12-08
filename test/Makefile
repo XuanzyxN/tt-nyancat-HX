@@ -5,7 +5,7 @@
 SIM ?= icarus
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = tt_um_nyan.sv graphics.sv music.sv
+PROJECT_SOURCES = tt_um_xuanzyx_nyan.sv graphics.sv music.sv
 
 ifneq ($(GATES),yes)
 
