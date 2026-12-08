@@ -6,9 +6,9 @@ project:
   language:     Verilog
   clock_hz:     25000000
   tiles:        1x1
-  top_module:   tt_um_nyan
+  top_module:   tt_um_xuanzyx_nyan
   source_files:
-    - tt_um_nyan.sv
+    - tt_um_xuanzyx_nyan.sv
     - graphics.sv
     - music.sv
 
